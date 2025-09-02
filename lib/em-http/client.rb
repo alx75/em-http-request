@@ -40,7 +40,7 @@ module EventMachine
       @response_header = HttpResponseHeader.new
       @state = :response_header
 
-      @response = ''
+      @response = String.new
       @error = nil
       @content_decoder = nil
       @content_charset = nil
